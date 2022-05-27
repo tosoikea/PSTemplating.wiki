@@ -43,11 +43,11 @@ This operation generates values counting from x to y.
 ### countDown[x,y]
 This operation generates values counting from y to x.
 
-### replace[,]
-This operation defines a simple regex replacement. The value to the left of the comma defines the search regex, while the right value defines it's replacement. 
+### replace[x,y]
+This operation defines a simple regex replacement. The value x defines the search regex, while the value y defines it's replacement. 
 The characters **{,},(,),[,]** are **forbidden**!
 
-### selection
+### sel[x]
 This operation defines a simple index based selection. A comma list of indexes can also be specified.
 If the value can not be index by the supplied value (e.g. to small), then an **empty string** is returned.
 

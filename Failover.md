@@ -1,4 +1,4 @@
-A schema string includes a failover **?** characteristic for operations and substitution variables. Given a failover characteristic, an operation generates new paths where it is either evaluated or not. The same applies for variables.
+A schema string includes a failover **?** characteristic for operation groups and substitution variables. Given a failover characteristic, an operation group generates new paths where its operations are either evaluated or not. The same applies for variables.
 
 ### {?x}.{y} with x=A;y=B
 Because x is marked as a failover variable, the module generates the following valid values.

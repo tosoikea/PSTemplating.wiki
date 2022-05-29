@@ -1,4 +1,4 @@
-During evaluation of a scheme string an operation tree is built. A scheme can have different, valid paths depending on the mandatory of an operation. The operation tree includes every possible, valid constellation of operations.
+A schema string includes a failover **?** characteristic for operations and substitution variables. Given a failover characteristic, an operation generates new paths where it is either evaluated or not. The same applies for variables.
 
 ### {?x}.{y} with x=A;y=B
 Because x is marked as a failover variable, the module generates the following valid values.

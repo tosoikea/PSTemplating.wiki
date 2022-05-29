@@ -11,11 +11,3 @@ Because the selector 0 and countUp are marked as failover operations, the module
 * t1
 * t2
 * t3
-
-### {variable(lower)(?sel[0]?countUp[1,3])} with x=TEST
-Because the selector 0 is marked as failover with an additional failover to the countUp operation, the module generates the following valid values.
-* test
-* t
-* test1
-* test2
-* test3
